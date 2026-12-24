@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 <img src="" alt="EmotiX" />
@@ -590,3 +591,5 @@ Please ensure your code follows the existing project structure and styling conve
 - Frontend: npm run dev
 - Backend : venv\Scripts\activate  AND 
  uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+
