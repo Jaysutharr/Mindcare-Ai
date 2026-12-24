@@ -3,7 +3,7 @@
 
 <img src="" alt="EmotiX" />
 
-# 🧠 EmotiX
+# 🧠 Mindcare Ai
 ### *A Smart Mental Health Counselling System Using Multimodal AI*
 
 [![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
